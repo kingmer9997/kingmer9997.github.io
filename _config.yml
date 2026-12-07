@@ -1,0 +1,15 @@
+title: kingmer9997
+description: 만든 것과 겪은 것
+theme: minima
+lang: ko
+timezone: Asia/Seoul
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+  - jekyll-relative-links
+  - jekyll-feed
+titles_from_headings:
+  strip_title: true
+exclude:
+  - README.md
